@@ -38,7 +38,14 @@ public class Exit : MonoBehaviour
         SceneManager.LoadScene(SceneManager.GetActiveScene().buildIndex);
     }
 
+    public void BackToMenu()
+    {
+        Time.timeScale = 1;
+        SceneManager.LoadScene("Main Menu");
+    }
 
-
-
+    public void Resume()
+    {
+        UIManager.Instance.Resume();
+    }
 }

@@ -41,4 +41,12 @@ public class InputManager : MonoBehaviour
             attackSystem.ThrowRock();
         }
     }
+
+    public void OnPause(InputAction.CallbackContext context)
+    {
+        if(context.performed)
+        {
+            UIManager.Instance.Pause();
+        }
+    }
 }
