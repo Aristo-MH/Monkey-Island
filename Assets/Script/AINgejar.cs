@@ -84,4 +84,12 @@ public class AINgejar : MonoBehaviour
         Gizmos.DrawWireSphere(transform.position, radius);
         Gizmos.DrawRay(transform.position, transform.forward * range);
     }
+
+    public void Attack()
+    {
+        if (player != null)
+        {
+            HealthManager.instance.TakeDamage(10);
+        }
+    }
 }
